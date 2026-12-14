@@ -22,11 +22,14 @@ class ExportStaticSiteTest extends TestCase
             $this->assertFileExists($indexFile);
             $this->assertFileExists($outputDir.DIRECTORY_SEPARATOR.'.nojekyll');
             $this->assertFileExists($outputDir.DIRECTORY_SEPARATOR.'images'.DIRECTORY_SEPARATOR.'profil.jpeg');
+            $this->assertFileExists($outputDir.DIRECTORY_SEPARATOR.'images'.DIRECTORY_SEPARATOR.'project1.webp');
+            $this->assertFileExists($outputDir.DIRECTORY_SEPARATOR.'images'.DIRECTORY_SEPARATOR.'project4.webp');
             $this->assertFileExists($outputDir.DIRECTORY_SEPARATOR.'build'.DIRECTORY_SEPARATOR.'manifest.json');
 
             $html = File::get($indexFile);
             $this->assertStringContainsString('Ananda Rizkia Wulandari', $html);
             $this->assertStringContainsString('/portofolio/images/profil.jpeg', $html);
+            $this->assertStringContainsString('/portofolio/images/project1.webp', $html);
             $this->assertStringContainsString('/portofolio/build/assets/', $html);
         } finally {
             File::deleteDirectory($outputDir);

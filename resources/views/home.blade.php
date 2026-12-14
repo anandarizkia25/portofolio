@@ -360,6 +360,7 @@
                     <img
                         src="{{ asset($project['image']) }}"
                         alt="{{ $project['title'] }}"
+                        decoding="async"
                         class="w-full h-52 object-cover group-hover:scale-103 transition duration-300"
                     >
                     <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/95 border border-pink-200 text-[11px] font-bold text-pink-600 shadow-xs">
