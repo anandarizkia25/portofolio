@@ -20,7 +20,7 @@ class PortfolioController extends Controller
             'photo' => 'images/profil.jpeg',
             'email' => 'nankikia25@gmail.com',
             'github' => 'https://github.com/anandarizkia25',
-            'instagram' => 'https://instagram.com/ikbarrrrrrrrrrr',
+            'instagram' => 'https://instagram.com/anndrzkia',
         ];
 
         $hardSkills = [
